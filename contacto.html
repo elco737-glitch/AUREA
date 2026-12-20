@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contacta con Aurea Editorial. Envíanos tus consultas, propuestas y sugerencias.">
+
+    <meta name="author" content="Aurea Editorial">
+
+    <title>Contacto | Aurea Editorial</title>
+
+    <!-- Tipografías de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:wght@400;500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Hojas de estilo -->
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/contacto.css">
+
+</head>
+
+<body>
+
+    <!-- CABECERA Y NAVEGACIÓN -->
+    <header class="header">
+        <nav class="navegacion" aria-label="Navegación principal">
+
+            <!-- LOGOTIPO -->
+            <a href="index.html" class="logo">
+                <span class="logo-nombre">AUREA</span>
+                <span class="logo-descripcion">EDITORIAL INDEPENDENT</span>
+            </a>
+
+            <!-- MENÚ -->
+            <ul class="menu">
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="catalogo.html">Catàleg</a></li>
+                <li><a href="nosotros.html">Nosaltres</a></li>
+                <li><a href="contacto.html">Contacte</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main class="contacto">
+
+        <!-- PORTADA -->
+        <section class="contacto-portada">
+
+            <div class="contacto-portada-contenido">
+
+                <p class="etiqueta-seccion">SOM AQUÍ PER A ESCOLTAR-TE</p>
+
+                <h1>Parlem d'històries.</h1>
+
+                <p>
+                    Tens alguna pregunta, proposta o simplement
+                    vols posar-te en contacte amb nosaltres?
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FORMULARIO E INFORMACIÓN -->
+        <section class="contacto-contenido">
+
+            <!-- FORMULARIO -->
+            <div class="formulario-contenedor">
+
+                <p class="etiqueta-seccion">ESCRIU-NOS</p>
+
+                <h2>Explica'ns què necessites.</h2>
+
+                <p class="formulario-introduccion">
+                   Completa el següent formulari i deixa'ns el teu missatge.
+                </p>
+
+
+                <form class="formulario-contacto" action="#" method="post">
+
+                    <div class="campo-formulario">
+
+                        <label for="nombre">Nom complet</label>
+
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Tu nombre"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="email">Correu electrònic</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="nombre@ejemplo.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="asunto">Motiu de contacte</label>
+
+                        <select id="asunto" name="asunto" required>
+
+                            <option value="" disabled selected>
+                                Selecciona una opció
+                            </option>
+
+                            <option value="consulta">
+                                Consulta general
+                            </option>
+
+                            <option value="libros">
+                                Informació sobre llibres
+                            </option>
+
+                            <option value="colaboracion">
+                                Proposta de col·laboració
+                            </option>
+
+                            <option value="distribucion">
+                                Distribució i llibreries
+                            </option>
+
+                            <option value="otro">
+                                Altres motius
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="mensaje">El teu missatge</label>
+
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="6"
+                            placeholder="Escribe aquí tu mensaje..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- CONSENTIMIENTO DE PRIVACIDAD -->
+                    <div class="campo-privacidad">
+
+                        <input
+                            type="checkbox"
+                            id="privacidad"
+                            name="privacidad"
+                            required
+                        >
+
+                        <label for="privacidad">
+                            He llegit i accepto la
+                            <a href="privacidad.html">política de privacitat</a>.
+                        </label>
+
+                    </div>
+
+
+                    <button type="submit" class="boton-contacto">
+                        ENVIAR MISSATGE
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <aside class="contacto-informacion">
+
+                <p class="etiqueta-seccion">AUREA EDITORIAL</p>
+
+                <h2>També pots trobar-nos aquí.</h2>
+
+                <div class="dato-contacto">
+
+                    <h3>Ubicació</h3>
+
+                    <p>
+                        Barcelona, España.
+                        <br>
+                        Sedi central i oficines editorials.
+                    </p>
+
+                </div>
+
+
+                <div class="dato-contacto">
+
+                    <h3>Correu electrònic</h3>
+
+                    <p>
+                        contacto@aureaeditorial.com
+                    </p>
+
+                </div>
+
+
+                <div class="dato-contacto">
+
+                    <h3>Activitat</h3>
+
+                    <p>
+                       Edició, disseny, impressió i distribució
+                        de llibres.
+                    </p>
+
+                </div>
+
+
+                <div class="contacto-frase">
+
+                    <p>
+                        Cada història comença amb una conversa.
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="footer-contenido">
+
+            <div class="footer-marca">
+                <h2>AUREA</h2>
+                <p>Editorial independiente</p>
+                <span>Las historias merecen perdurar.</span>
+            </div>
+
+            <div class="footer-enlaces">
+                <h3>EXPLORA</h3>
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+
+            <div class="footer-redes">
+                <h3>SÍGUENOS</h3>
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="mailto:hola@aurea.com">Correo electrónico</a>
+            </div>
+
+        </div>
+
+        <div class="footer-inferior">
+            <p>© 2026 AUREA · Todos los derechos reservados</p>
+            <div>
+                <a href="privacidad.html">Política de privacidad</a>
+                <a href="aviso-legal.html">Aviso legal</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

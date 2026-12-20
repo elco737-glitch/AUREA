@@ -1,0 +1,276 @@
+
+/*PÁGINA CONTACTO - AUREA*/
+
+.contacto {
+    background-color: var(--negro);
+    color: var(--pergamino);
+}
+
+
+/*PORTADA */
+
+.contacto-portada {
+    min-height: 380px;
+
+    background:
+        linear-gradient(
+            rgba(16, 13, 18, 0.65),
+            rgba(16, 13, 18, 0.85)
+        ),
+        url("../IMG/sostenibilidad.jpg") center / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.contacto-portada-contenido {
+    max-width: 750px;
+}
+
+.etiqueta-seccion {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--dorado);
+    margin-bottom: 20px;
+}
+
+.contacto-portada h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(45px, 7vw, 75px);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.contacto-portada-contenido > p:last-child {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/*CONTENIDO PRINCIPAL */
+
+.contacto-contenido {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 90px;
+    padding: 100px 10%;
+    align-items: start;
+}
+
+
+/*FORMULARIO */
+
+.formulario-contenedor h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 4vw, 48px);
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.formulario-introduccion {
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    color: var(--pergamino);
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.campo-formulario label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--dorado);
+}
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--nogal);
+    border: 1px solid #493641;
+    color: var(--pergamino);
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.campo-formulario input:focus,
+.campo-formulario select:focus,
+.campo-formulario textarea:focus {
+    border-color: var(--dorado);
+}
+
+.campo-formulario input::placeholder,
+.campo-formulario textarea::placeholder {
+    color: #A99CA5;
+}
+
+.campo-formulario textarea {
+    resize: vertical;
+}
+
+.campo-formulario select {
+    cursor: pointer;
+}
+
+.campo-formulario select option {
+    background-color: var(--nogal);
+    color: var(--pergamino);
+}
+
+
+/*PRIVACIDAD */
+
+.campo-privacidad {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+.campo-privacidad input {
+    margin-top: 3px;
+    accent-color: var(--vino);
+    cursor: pointer;
+}
+
+.campo-privacidad label {
+    font-family: 'Lora', serif;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.campo-privacidad a {
+    color: var(--dorado);
+    text-decoration: underline;
+}
+
+
+/* BOTÓN */
+
+.boton-contacto {
+    align-self: flex-start;
+    padding: 16px 30px;
+    background-color: var(--burdeos);
+    border: 1px solid var(--burdeos);
+    color: var(--pergamino);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton-contacto:hover {
+    background-color: transparent;
+    border-color: var(--dorado);
+    color: var(--dorado);
+}
+
+
+/*INFORMACIÓN DE CONTACTO*/
+
+.contacto-informacion {
+    background-color: var(--nogal);
+    border: 1px solid var(--burdeos);
+    padding: 45px 35px;
+}
+
+.contacto-informacion h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 40px;
+}
+
+.dato-contacto {
+    padding: 22px 0;
+    border-bottom: 1px solid #493641;
+}
+
+.dato-contacto h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: var(--dorado);
+    margin-bottom: 10px;
+}
+
+.dato-contacto p {
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.contacto-frase {
+    margin-top: 35px;
+    padding-left: 20px;
+    border-left: 2px solid var(--vino);
+}
+
+.contacto-frase p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+
+/*DISEÑO RESPONSIV */
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+
+    .contacto-contenido {
+        gap: 40px;
+        padding: 80px 6%;
+    }
+
+}
+
+
+/* MÓVILES */
+
+@media (max-width: 768px) {
+
+    .contacto-portada {
+        min-height: 320px;
+    }
+
+    .contacto-contenido {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding: 65px 7%;
+    }
+
+    .contacto-informacion {
+        padding: 35px 25px;
+    }
+
+    .boton-contacto {
+        width: 100%;
+    }
+
+}

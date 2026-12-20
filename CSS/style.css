@@ -1,0 +1,235 @@
+
+/*CONFIGURACIÓN GENERAL*/
+
+/* Eliminamos márgenes y espacios predeterminados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Colores y tipografías de Aurea */
+:root {
+    --negro: #100D12;
+    --nogal: #1B171D;
+    --burdeos: #491426;
+    --dorado: #B8AEB7;
+    --pergamino: #E8DFE2;
+    --vino: #70243D;
+}
+
+/* Estilos generales de la página */
+body {
+    background-color: var(--negro);
+    color: var(--pergamino);
+    font-family: 'Lora', serif;
+}
+
+
+/*CABECERA Y NAVEGACIÓN*/
+
+.header {
+    background-color: var(--nogal);
+    border-bottom: 1px solid var(--burdeos);
+    padding: 22px 7%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Organización del menú */
+.navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logotipo */
+.logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--pergamino);
+}
+
+.logo-nombre {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.logo-descripcion {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--dorado);
+}
+
+/* Enlaces del menú */
+.menu {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--pergamino);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+/* Efecto al pasar el ratón */
+.menu a:hover {
+    color: var(--vino);
+}
+
+/* Línea decorativa al pasar el ratón */
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 1px;
+    background-color: var(--vino);
+    transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+
+/*PIE DE PÁGINA*/
+
+.footer {
+    background-color: var(--nogal);
+    padding: 65px 10% 25px;
+    border-top: 1px solid var(--burdeos);
+    color: var(--pergamino);
+    box-shadow: 0 -5px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Distribución de las tres columnas */
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    padding-bottom: 50px;
+}
+
+/* Marca AUREA */
+
+.footer-marca h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    color: var(--pergamino);
+}
+
+.footer-marca p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin: 5px 0 15px;
+    color: var(--pergamino);
+}
+
+.footer-marca span {
+    color: var(--dorado);
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* Títulos de las columnas */
+
+.footer-enlaces h3,
+.footer-redes h3 {
+    color: var(--vino);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+/* Columnas de enlaces */
+
+.footer-enlaces,
+.footer-redes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Enlaces */
+
+.footer a,
+.footer a:link,
+.footer a:visited {
+    color: var(--pergamino);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+/*Efecto al pasar el ratón*/
+
+.footer a:hover {
+    color: var(--vino);
+}
+
+/* Franja inferior */
+
+.footer-inferior {
+    border-top: 1px solid rgba(184, 174, 183, 0.25);
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+}
+
+.footer-inferior p {
+    color: var(--pergamino);
+}
+
+.footer-inferior div {
+    display: flex;
+    gap: 25px;
+}
+
+
+/*FOOTER RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .footer {
+        padding: 50px 7% 25px;
+    }
+
+    .footer-contenido {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .footer-inferior {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .footer-inferior div {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}

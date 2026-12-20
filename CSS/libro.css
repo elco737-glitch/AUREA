@@ -1,0 +1,245 @@
+
+/*FICHA INDIVIDUAL DE LIBROS*/
+
+/* CONTENEDOR PRINCIPAL */
+
+.ficha-libro {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 8%;
+    color: var(--pergamino);
+}
+
+
+/* VOLVER AL CATÁLOGO */
+
+.volver-catalogo {
+    display: inline-block;
+    margin-bottom: 45px;
+    color: var(--dorado);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+.volver-catalogo:hover {
+    color: white;
+}
+
+
+/* DISTRIBUCIÓN DE LA FICHA */
+
+.detalle-libro {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 85px;
+}
+
+
+/* PORTADA */
+
+.portada-detalle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.portada-detalle img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.55);
+    transition: transform 0.4s ease;
+}
+
+.portada-detalle img:hover {
+    transform: translateY(-8px);
+}
+
+
+/* INFORMACIÓN DEL LIBRO */
+
+.informacion-libro {
+    max-width: 600px;
+}
+
+.genero-libro {
+    color: var(--dorado);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.informacion-libro h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.05;
+    margin: 0 0 15px;
+    color: var(--pergamino);
+}
+
+.autor-libro {
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+    color: var(--dorado);
+    font-style: italic;
+}
+
+.separador {
+    width: 65px;
+    height: 2px;
+    background-color: var(--burdeos);
+    margin: 30px 0;
+}
+
+
+/* SINOPSIS */
+
+.informacion-libro h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+#sinopsis-libro {
+    font-family: 'Lora', serif;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: #c9bec5;
+}
+
+
+/* DATOS EDITORIALES */
+
+.datos-libro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 35px;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(232, 223, 226, 0.15);
+}
+
+.datos-libro span {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dorado);
+    margin-bottom: 8px;
+}
+
+.datos-libro p {
+    font-family: 'Lora', serif;
+    font-size: 0.9rem;
+    color: var(--pergamino);
+    margin: 0;
+}
+
+
+/* MENSAJE EDITORIAL */
+
+.mensaje-editorial {
+    text-align: center;
+    margin-top: 110px;
+    padding: 55px 20px;
+    border-top: 1px solid rgba(232, 223, 226, 0.15);
+}
+
+.mensaje-editorial p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    color: var(--pergamino);
+    margin-bottom: 10px;
+}
+
+.mensaje-editorial span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: var(--dorado);
+}
+
+
+/*DISEÑO RESPONSIVE*/
+
+@media (max-width: 850px) {
+
+    .detalle-libro {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .portada-detalle img {
+        max-width: 300px;
+    }
+
+    .informacion-libro {
+        max-width: 100%;
+    }
+
+    .mensaje-editorial {
+        margin-top: 70px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .ficha-libro {
+        padding: 45px 6%;
+    }
+
+    .volver-catalogo {
+        margin-bottom: 30px;
+    }
+
+    .portada-detalle img {
+        max-width: 240px;
+    }
+
+    .datos-libro {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .mensaje-editorial p {
+        font-size: 1.8rem;
+    }
+
+}
+
+/* ENLACE A LA EDITORIAL */
+
+#enlace-editorial {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--dorado);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-bottom: 1px solid var(--burdeos);
+    padding-bottom: 6px;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+#enlace-editorial:hover {
+    color: var(--pergamino);
+    border-color: var(--dorado);
+}
+
+#enlace-editorial:focus-visible {
+    outline: 2px solid var(--dorado);
+    outline-offset: 5px;
+}

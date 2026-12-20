@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Llibre | Aurea Editorial</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/libro.css">
+
+    <script src="JS/libros.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CAPÇALERA -->
+    <header class="header">
+
+        <nav class="navegacion" aria-label="Navegació principal">
+
+            <a href="index.html" class="logo">
+                <span class="logo-nombre">AUREA</span>
+                <span class="logo-descripcion">EDITORIAL INDEPENDENT</span>
+            </a>
+
+            <ul class="menu">
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="catalogo.html">Catàleg</a></li>
+                <li><a href="nosotros.html">Nosaltres</a></li>
+                <li><a href="contacto.html">Contacte</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTINGUT PRINCIPAL -->
+    <main class="ficha-libro">
+
+        <a href="catalogo.html" class="volver-catalogo">
+            ← Tornar al catàleg
+        </a>
+
+        <section class="detalle-libro">
+
+            <div class="portada-detalle">
+                <img id="portada-libro"
+                     src="IMG/libro1.jpg"
+                     alt="Portada del llibre">
+            </div>
+
+            <div class="informacion-libro">
+
+                <p id="genero-libro" class="genero-libro"></p>
+
+                <h1 id="titulo-libro">Títol del llibre</h1>
+
+                <p id="autor-libro" class="autor-libro"></p>
+
+                <div class="separador"></div>
+
+                <h2>Sinopsi</h2>
+
+                <p id="sinopsis-libro">
+                    Descobreix aquesta història.
+                </p>
+                <a id="enlace-editorial" href="#" target="_blank" rel="noopener noreferrer">
+                    Consultar aquesta edició a l'editorial
+                </a>
+
+                <div class="datos-libro">
+
+                    <div>
+                        <span>Autor/a</span>
+                        <p id="dato-autor"></p>
+                    </div>
+
+                    <div>
+                        <span>Gènere</span>
+                        <p id="dato-genero"></p>
+                    </div>
+
+                    <div>
+                        <span>Editorial</span>
+                        <p id="dato-editorial"></p>
+                    </div>
+
+                    <div>
+                        <span>Format</span>
+                        <p id="dato-formato"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="mensaje-editorial">
+            <h2>Les històries mereixen perdurar.</h2>
+            <span>Descobreix el món d'Aurea.</span>
+        </section>
+
+    </main>
+
+
+    <!-- PEU DE PÀGINA -->
+    <footer class="footer">
+
+        <div class="footer-contenido">
+
+            <div class="footer-marca">
+                <h2>AUREA</h2>
+                <p>Les històries mereixen perdurar.</p>
+            </div>
+
+            <div class="footer-enlaces">
+                <h3>Explora</h3>
+                <a href="index.html">Inici</a>
+                <a href="catalogo.html">Catàleg</a>
+                <a href="nosotros.html">Nosaltres</a>
+                <a href="contacto.html">Contacte</a>
+            </div>
+
+        </div>
+
+        <div class="footer-inferior">
+            <p>© 2026 Aurea Editorial. Tots els drets reservats.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

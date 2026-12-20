@@ -1,0 +1,448 @@
+
+/* PORTADA PRINCIPAL - HERO */
+
+.hero {
+    min-height: 85vh;
+
+    background-color: var(--negro);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 60px 20px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Contenido de la portada */
+.hero-contenido {
+    max-width: 850px;
+}
+
+/* Pequeña frase superior */
+.hero-etiqueta {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--dorado);
+    margin-bottom: 30px;
+}
+
+/* Título principal */
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 7vw, 88px);
+    font-weight: 500;
+    line-height: 1.05;
+    color: var(--pergamino);
+    margin-bottom: 25px;
+}
+
+/* Descripción */
+.hero-descripcion {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--pergamino);
+    margin-bottom: 40px;
+}
+
+/* Botón principal */
+.boton-principal {
+    display: inline-block;
+    background-color: var(--burdeos);
+    color: var(--pergamino);
+
+    padding: 16px 30px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    border: 1px solid var(--dorado);
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Efecto del botón */
+.boton-principal:hover {
+    background-color: var(--nogal);
+    transform: translateY(-3px);
+}
+
+/*PRESENTACIÓN DE AUREA*/
+
+.presentacion {
+    background-color: var(--negro);
+    padding: clamp(80px, 10vw, 140px) 10%;
+    text-align: center;
+}
+
+.presentacion-contenido {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.etiqueta-seccion {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--dorado);
+    margin-bottom: 25px;
+}
+
+.presentacion h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.presentacion-contenido p:not(.etiqueta-seccion) {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.enlace-texto {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--dorado);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.enlace-texto:hover {
+    color: var(--pergamino);
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 768px) {
+    .presentacion {
+        padding: 75px 7%;
+    }
+
+    .presentacion h2 {
+        font-size: 34px;
+    }
+
+    .presentacion-contenido p:not(.etiqueta-seccion) {
+        font-size: 14px;
+    }
+}
+
+/* Título */
+.presentacion h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--pergamino);
+    margin-bottom: 30px;
+}
+
+/* Párrafos */
+.presentacion-contenido p:not(.etiqueta-seccion) {
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--pergamino);
+    margin-bottom: 18px;
+}
+
+/* Enlace */
+.enlace-texto {
+    display: inline-block;
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--dorado);
+    transition: color 0.3s ease;
+}
+
+.enlace-texto:hover {
+    color: var(--pergamino);
+}
+/* LIBROS DESTACADOS */
+
+.libros-destacados {
+    background-color: var(--nogal);
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+/* Cabecera de la sección */
+.libros-cabecera {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+    padding: 0 20px;
+}
+
+.libros-cabecera h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 500;
+    color: var(--pergamino);
+    margin-bottom: 20px;
+}
+
+.libros-cabecera > p:last-child {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--pergamino);
+}
+
+/* Fila horizontal de libros */
+.carrusel-libros {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding: 35px 8% 45px;
+    scroll-snap-type: x mandatory;
+    cursor: grab;
+}
+
+/* Mientras arrastramos */
+.carrusel-libros:active {
+    cursor: grabbing;
+}
+
+/* Ocultamos la barra de desplazamiento */
+.carrusel-libros::-webkit-scrollbar {
+    display: none;
+}
+
+.carrusel-libros {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding: 35px 15% 45px;
+    scroll-snap-type: x mandatory;
+    cursor: grab;
+}
+
+/* Espacio adicional al final del carrusel */
+.carrusel-libros::after {
+    content: "";
+    flex: 0 0 1px;
+}
+
+/* Cada portada */
+.libro {
+    flex: 0 0 230px;
+    scroll-snap-align: center;
+    transition: transform 0.3s ease;
+}
+
+.libro img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border: 1px solid var(--dorado);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+/* Efecto al pasar el ratón */
+.libro:hover img {
+    transform: translateY(-8px);
+}
+
+/* Texto de indicación */
+.indicacion-carrusel {
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--dorado);
+}
+/* Libro central destacado */
+.libro.destacado img {
+    transform: scale(1.12);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.5);
+    border-color: var(--dorado);
+}
+
+/*COMPROMISO CON LA SOSTENIBILIDAD */
+
+.sostenibilidad {
+    background-color: var(--negro);
+    padding: 120px 10%;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+/* Imagen */
+.sostenibilidad-imagen {
+    flex: 0 0 35%;
+}
+
+.sostenibilidad-imagen img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--dorado);
+}
+
+/* Contenido */
+.sostenibilidad-contenido {
+    flex: 1;
+    min-width: 0;
+}
+
+.sostenibilidad-contenido h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 4vw, 55px);
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--pergamino);
+    margin-bottom: 25px;
+}
+
+.sostenibilidad-contenido p:not(.etiqueta-seccion) {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--pergamino);
+    margin-bottom: 18px;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 768px) {
+    .sostenibilidad {
+        flex-direction: column;
+        gap: 40px;
+        padding: 80px 7%;
+    }
+
+    .sostenibilidad-imagen img {
+        height: 350px;
+    }
+}
+
+/* VÍDEO EDITORIAL */
+
+.video-editorial {
+    background-color: var(--nogal);
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.video-cabecera {
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.video-editorial h2,
+.newsletter h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 46px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.video-cabecera p:not(.etiqueta-seccion) {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--pergamino);
+}
+
+.video-contenedor {
+    max-width: 950px;
+    margin: 0 auto;
+    border: 1px solid var(--dorado);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.video-contenedor video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/*NEWSLETTER */
+
+.newsletter {
+    background-color: var(--negro);
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.newsletter h2 {
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+.newsletter p:not(.etiqueta-seccion) {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--pergamino);
+}
+
+.newsletter .boton-principal {
+    display: inline-block;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .video-editorial,
+    .newsletter {
+        padding: 75px 7%;
+    }
+
+    .video-editorial h2,
+    .newsletter h2 {
+        font-size: 36px;
+    }
+}
+/* CAPA DE PÉTALOS */
+.petalos {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero-contenido {
+    position: relative;
+    z-index: 2;
+}
+/* PÉTALOS DE LA PORTADA */
+
+.petalo {
+    position: absolute;
+    top: 0;
+    width: 13px;
+    height: 19px;
+    background: linear-gradient(135deg, #8b2947, #4b1429);
+    border-radius: 80% 0 80% 0;
+    opacity: 0.75;
+    transition: transform 0.1s linear;
+}

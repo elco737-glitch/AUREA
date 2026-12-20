@@ -372,12 +372,15 @@
     margin: 0 auto;
     border: 1px solid var(--dorado);
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
 }
 
-.video-contenedor video {
+.video-contenedor iframe {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    border: none;
 }
 
 
